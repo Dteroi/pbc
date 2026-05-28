@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CSS Custom Properties for theming */
+:root {
+  --primary-color: #3b82f6;
+}
+
+/* Base reset & typography */
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+/* Inputs */
+.input {
+  @apply w-full px-4 py-2 border border-gray-300 rounded-md
+         focus:outline-none focus:ring-2 focus:ring-blue-500;
+}
+
+/* Primary button */
+.btn-primary {
+  @apply bg-blue-600 text-white px-4 py-2 rounded-md
+         hover:bg-blue-700 transition disabled:opacity-50;
+}
+
+/* Custom button with theme color */
+.btn-themed {
+  background-color: var(--primary-color);
+  @apply text-white px-4 py-2 rounded-md transition disabled:opacity-50;
+}
+
+.btn-themed:hover {
+  filter: brightness(0.9);
+}
+
+/* Focus ring with theme color */
+.focus-themed:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--primary-color);
+}
+

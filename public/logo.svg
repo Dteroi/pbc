@@ -1,0 +1,6 @@
+<svg width="120" height="40" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="40" rx="8" fill="#3B82F6"/>
+  <path d="M20 12C20 10.8954 20.8954 10 22 10H26C27.1046 10 28 10.8954 28 12V28C28 29.1046 27.1046 30 26 30H22C20.8954 30 20 29.1046 20 28V12Z" fill="white"/>
+  <path d="M24 8C25.1046 8 26 8.89543 26 10V12H22V10C22 8.89543 22.8954 8 24 8Z" fill="white"/>
+  <text x="36" y="25" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white">Church Portal</text>
+</svg>
